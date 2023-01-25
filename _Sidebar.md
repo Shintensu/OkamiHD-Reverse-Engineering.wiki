@@ -3,6 +3,8 @@
 * [Overview](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/overview)
 * [Other useful resources](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/otherresources)
 
+***
+
 # Code
 # Game Assets
 * [an](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/an)
@@ -39,3 +41,6 @@
 * [ut](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/ut)
 * [vt](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/vt)
 * [wp](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/wp)
+***
+
+***
