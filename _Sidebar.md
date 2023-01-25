@@ -4,6 +4,11 @@
 * [Other External Resources](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/Other-External-Resources)
 
 # Code
+* [app_install.vdf](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/app_install.vdf)
+* [flower_kernel.dll](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/flower_kernel.dll)
+* [main.dll](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/main.dll)
+* [okami.exe](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/okami.exe)
+* [steam_api64.dll](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/steam_api64.dll)
 
 # Game Assets
 * [an](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/an)
