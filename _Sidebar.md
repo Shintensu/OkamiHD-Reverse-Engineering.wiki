@@ -1,6 +1,6 @@
 Game Assets
 * [an](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/an)
-* [bgm](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/bgm)
+** [bgm](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/bgm)
 * [config](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/config)
 * [dr](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/dr)
 * [em](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/em)
