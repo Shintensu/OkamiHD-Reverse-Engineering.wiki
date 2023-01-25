@@ -3,7 +3,7 @@
 * [Overview](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/overview)
 * [Other External Resources](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/Other-External-Resources)
 
-# Game Assets
+# Game Assets (data_pc)
 * [an](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/an)
 * [bgm](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/bgm)
 * [config](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/config)
