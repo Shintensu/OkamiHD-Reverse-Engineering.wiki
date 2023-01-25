@@ -1,4 +1,5 @@
 # Home
+* [About](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki)
 # Code
 # Game Assets
 * [an](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/an)
