@@ -1,7 +1,7 @@
 # Home
 * [About](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki)
 * [Overview](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/overview)
-* [Other useful resources](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/Other-External-Resources)
+* [Other External Resources](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/Other-External-Resources)
 
 # Code
 
