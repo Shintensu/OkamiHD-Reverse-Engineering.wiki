@@ -3,13 +3,6 @@
 * [Overview](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/overview)
 * [Other External Resources](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/Other-External-Resources)
 
-# Code
-* [app_install.vdf](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/app_install.vdf)
-* [flower_kernel.dll](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/flower_kernel.dll)
-* [main.dll](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/main.dll)
-* [okami.exe](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/okami.exe)
-* [steam_api64.dll](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/steam_api64.dll)
-
 # Game Assets
 * [an](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/an)
 * [bgm](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/bgm)
@@ -45,3 +38,13 @@
 * [ut](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/ut)
 * [vt](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/vt)
 * [wp](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/wp)
+
+# Other Assets
+* [Wallpapers](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/wallpapers)
+
+# Code
+* [app_install.vdf](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/app_install.vdf)
+* [flower_kernel.dll](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/flower_kernel.dll)
+* [main.dll](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/main.dll)
+* [okami.exe](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/okami.exe)
+* [steam_api64.dll](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/steam_api64.dll)
