@@ -4,6 +4,11 @@
 * [Other External Resources](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/Other-External-Resources)
 
 # Game Assets (data_pc)
+<details>
+<summary><a href="https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/an"> data/data_pc/data_switch </a></summary>
+<br>
+ <ul>
+
 * [an](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/an)
 * [bgm](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/bgm)
 * [config](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/config)
@@ -38,6 +43,9 @@
 * [ut](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/ut)
 * [vt](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/vt)
 * [wp](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/wp)
+</ul>
+</details>
+
 
 # Other Assets
 * [Wallpapers](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/wallpapers)
