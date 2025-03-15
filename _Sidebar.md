@@ -7,7 +7,6 @@
 <details>
 <summary><a href="https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/an"> data/data_pc/data_switch </a></summary>
 <br>
- <ul>
 
 * [an](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/an)
 * [bgm](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/bgm)
@@ -43,7 +42,6 @@
 * [ut](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/ut)
 * [vt](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/vt)
 * [wp](https://github.com/Shintensu/OkamiHD-Reverse-Engineering/wiki/wp)
-</ul>
 </details>
 
 
